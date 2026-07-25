@@ -237,10 +237,7 @@ form.addEventListener("submit", async function (e) {
 
     try {
 
-        const API_URL =
-    window.location.hostname === "localhost"
-        ? "http://localhost:8443/api/invoices"
-        : "https://vendor-invoice-server.vercel.app/api/invoices";
+        const API_URL ="https://vendor-invoice-server.vercel.app/api/invoices";
 
         const response = await fetch(API_URL, {
 
